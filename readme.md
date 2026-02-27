@@ -62,4 +62,4 @@ en Node.js se manejan como las variables .env
 instalar el paquete dotenv y configurarlo (nota Nodejs ya lo implementa nativo)
 - npm i dotenv
 - crear archivo .env en la raiz del proyecto
-- ver el ejemplo de archivo .env (crear estilo constantes)f
+- ver el ejemplo de archivo .env (crear estilo constantes)ff
